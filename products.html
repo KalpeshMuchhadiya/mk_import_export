@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | GlobalTrade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+          <circle cx="21" cy="21" r="20" fill="#0f6b4f"/>
+          <path d="M21 6 A15 15 0 0 0 21 36 A15 15 0 0 0 21 6 M6 21 H36 M21 6 Q30 21 21 36 Q12 21 21 6" fill="none" stroke="#f29f05" stroke-width="2.4"/>
+          <path d="M12 28 L21 14 L30 28 Z" fill="#f29f05" opacity="0.9"/>
+        </svg>
+        <div>M.K GlobalTrade<small>Import &amp; Export</small></div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="import-export.html">Import/Export</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="container">
+      <h1>Our Products</h1>
+      <p>Quality-checked food and goods available for export and import. Request samples or a price list for any item.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Products</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+        <button class="filter-btn" data-filter="goods">Goods</button>
+      </div>
+
+      <div class="grid">
+
+        <article class="product" data-category="food">
+          <div class="product-img food">🍚</div>
+          <div class="product-body">
+            <span class="tag-pill food">Food</span>
+            <h3>Basmati Rice</h3>
+            <p>Long-grain aged basmati, sorted and packed in 5 kg and 25 kg bags.</p>
+            <div class="product-meta"><span>Origin: India</span><span>Min. order: 1 ton</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="food">
+          <div class="product-img food">🍵</div>
+          <div class="product-body">
+            <span class="tag-pill food">Food</span>
+            <h3>Green Tea</h3>
+            <p>Hand-picked leaves with a light, fresh taste. Available in loose leaf or tea bags.</p>
+            <div class="product-meta"><span>Origin: China</span><span>Min. order: 500 kg</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="food">
+          <div class="product-img food">🌶️</div>
+          <div class="product-body">
+            <span class="tag-pill food">Food</span>
+            <h3>Black Pepper</h3>
+            <p>Whole and ground black pepper with high piperine content, lab tested.</p>
+            <div class="product-meta"><span>Origin: Vietnam</span><span>Min. order: 300 kg</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="food">
+          <div class="product-img food">🫒</div>
+          <div class="product-body">
+            <span class="tag-pill food">Food</span>
+            <h3>Extra Virgin Olive Oil</h3>
+            <p>Cold-pressed oil in glass and tin packs, with certificate of origin.</p>
+            <div class="product-meta"><span>Origin: Spain</span><span>Min. order: 1,000 L</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="food">
+          <div class="product-img food">🍜</div>
+          <div class="product-body">
+            <span class="tag-pill food">Food</span>
+            <h3>Rice Noodles</h3>
+            <p>Dried rice noodles in 400 g packs, ready for retail and food service.</p>
+            <div class="product-meta"><span>Origin: Thailand</span><span>Min. order: 2 tons</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="food">
+          <div class="product-img food">🥜</div>
+          <div class="product-body">
+            <span class="tag-pill food">Food</span>
+            <h3>Roasted Cashews</h3>
+            <p>Whole, grade W320 cashews, vacuum sealed for long shelf life.</p>
+            <div class="product-meta"><span>Origin: Vietnam</span><span>Min. order: 500 kg</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="goods">
+          <div class="product-img goods">👕</div>
+          <div class="product-body">
+            <span class="tag-pill goods">Goods</span>
+            <h3>Cotton T-Shirts</h3>
+            <p>100% combed cotton, available in custom colors and sizes for retail brands.</p>
+            <div class="product-meta"><span>Origin: Bangladesh</span><span>Min. order: 1,000 pcs</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="goods">
+          <div class="product-img goods">👜</div>
+          <div class="product-body">
+            <span class="tag-pill goods">Goods</span>
+            <h3>Leather Wallets</h3>
+            <p>Genuine leather wallets with stitched finishing and branded packaging options.</p>
+            <div class="product-meta"><span>Origin: India</span><span>Min. order: 300 pcs</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="goods">
+          <div class="product-img goods">☕</div>
+          <div class="product-body">
+            <span class="tag-pill goods">Goods</span>
+            <h3>Ceramic Mugs</h3>
+            <p>Glazed stoneware mugs for hotels, cafés, and gift shops. Dishwasher safe.</p>
+            <div class="product-meta"><span>Origin: Portugal</span><span>Min. order: 500 pcs</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="goods">
+          <div class="product-img goods">🧣</div>
+          <div class="product-body">
+            <span class="tag-pill goods">Goods</span>
+            <h3>Wool Scarves</h3>
+            <p>Soft woven scarves in winter colors, suitable for seasonal retail orders.</p>
+            <div class="product-meta"><span>Origin: Peru</span><span>Min. order: 200 pcs</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-category="goods">
+          <div class="product-img goods">⚙️</div>
+          <div class="product-body">
+            <span class="tag-pill goods">Goods</span>
+            <h3>Small Kitchen Machines</h3>
+            <p>Mixers and grinders with CE and safety certification for export markets.</p>
+            <div class="product-meta"><span>Origin: China</span><span>Min. order: 100 units</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="container cta">
+      <h2 style="color:#fff;">Need a product that is not listed?</h2>
+      <p>We source custom items on request. Send us the specifications and we will find a supplier.</p>
+      <a href="contact.html" class="btn btn-accent">Request a Product</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>GlobalTrade</h4>
+          <p>Your partner for reliable import and export of food and goods.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Trade</h4>
+          <ul>
+            <li><a href="import-export.html">Import Process</a></li>
+            <li><a href="import-export.html">Export Process</a></li>
+            <li><a href="contact.html">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>kalpeshmuchhadiya942@gmail.com</li>
+            <li>+91 9054098463</li>
+            <li>Rajkot, Gujarat, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© <span id="year"></span> M.K GlobalTrade Exports Pvt. Ltd. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

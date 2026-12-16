@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | GlobalTrade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+          <circle cx="21" cy="21" r="20" fill="#0f6b4f"/>
+          <path d="M21 6 A15 15 0 0 0 21 36 A15 15 0 0 0 21 6 M6 21 H36 M21 6 Q30 21 21 36 Q12 21 21 6" fill="none" stroke="#f29f05" stroke-width="2.4"/>
+          <path d="M12 28 L21 14 L30 28 Z" fill="#f29f05" opacity="0.9"/>
+        </svg>
+        <div>M.K GlobalTrade<small>Import &amp; Export</small></div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="import-export.html">Import/Export</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Send us your requirements and our trade team will reply within 24 hours.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container contact-layout">
+
+      <div class="contact-info">
+        <h2 style="margin-bottom:24px;">Get in Touch</h2>
+
+        <div class="info-item">
+          <div class="icon">📍</div>
+          <div>
+            <h3>Head Office</h3>
+            <p>M.K GlobalTrade Exports Pvt. Ltd.<br>            
+            Rajkot, Gujarat 360022, India</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon">📞</div>
+          <div>
+            <h3>Phone</h3>
+            <p>+91 9054098463<br>Mon to Sat, 9:30 AM to 6:30 PM IST</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon">✉️</div>
+          <div>
+            <h3>Email</h3>
+            <p>kalpeshmuchhadiya942@gmail.com<br>exports@globaltrade.example</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon">💬</div>
+          <div>
+            <h3>WhatsApp</h3>
+            <p>+91 9054098463 (quick quotes and shipment updates)</p>
+          </div>
+        </div>
+
+        <div class="map-box">Map location: Rajkot, Gujarat</div>
+      </div>
+
+      <div class="form-card">
+        <h2 style="margin-bottom:6px;">Send an Inquiry</h2>
+        <p style="color:var(--muted); margin-bottom:24px;">Fields marked with * are required.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="fullName">Full name *</label>
+              <input type="text" id="fullName" placeholder="Your name">
+              <span class="error" id="fullNameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" placeholder="you@company.com">
+              <span class="error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="company">Company name</label>
+              <input type="text" id="company" placeholder="Your company">
+            </div>
+
+            <div class="form-group">
+              <label for="country">Country</label>
+              <input type="text" id="country" placeholder="Your country">
+            </div>
+
+            <div class="form-group full">
+              <label for="service">I am interested in *</label>
+              <select id="service">
+                <option value="">Select a service</option>
+                <option>Export of food products</option>
+                <option>Export of goods</option>
+                <option>Import of food products</option>
+                <option>Import of goods</option>
+                <option>Logistics and shipping</option>
+                <option>Other</option>
+              </select>
+              <span class="error" id="serviceError"></span>
+            </div>
+
+            <div class="form-group full">
+              <label for="message">Message *</label>
+              <textarea id="message" placeholder="Tell us about the product, quantity, destination, and timeline."></textarea>
+              <span class="error" id="messageError"></span>
+            </div>
+
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="margin-top:20px; width:100%;">Send Inquiry</button>
+          <div id="formMessage" class="form-message"></div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>GlobalTrade</h4>
+          <p>Your partner for reliable import and export of food and goods.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Trade</h4>
+          <ul>
+            <li><a href="import-export.html">Import Process</a></li>
+            <li><a href="import-export.html">Export Process</a></li>
+            <li><a href="contact.html">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>kalpeshmuchhadiya942@gmail.com</li>
+            <li>+91 9054098463</li>
+            <li>Rajkot, Gujarat, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© <span id="year"></span> M.K GlobalTrade Exports Pvt. Ltd. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
